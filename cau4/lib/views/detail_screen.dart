@@ -4,7 +4,7 @@ import '../models/product.dart';
 class DetailScreen extends StatelessWidget {
   final Product product;
 
-  const DetailScreen({required this.product});
+  const DetailScreen({super.key, required this.product});
 
   @override
   Widget build(BuildContext context) {
